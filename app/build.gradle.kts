@@ -3,11 +3,11 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "uz.polissms"
+    namespace = "uz.smsgo"
     compileSdk = 34
     defaultConfig {
-        applicationId = "uz.polissms"
-        minSdk = 24
+        applicationId = "uz.smsgo"
+        minSdk = 26
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
